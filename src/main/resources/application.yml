@@ -1,0 +1,22 @@
+
+server:
+  port: 8081
+
+spring:
+  application:
+    name: backendservice
+  profiles:
+    active: @Spring.profiles.active@
+  devtools:
+    add-properties: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+
+logging:
+  level:
+    root: INFO
+    web: INFO
